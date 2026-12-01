@@ -3,41 +3,41 @@
   "mode": "daily",
   "network": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73ktiC1qzkkit8=",
   "networkName": "mainnet",
-  "date": "2026-11-30",
-  "startedAt": "2026-11-30T00:06:25.170Z",
-  "finishedAt": "2026-11-30T00:07:40.182Z",
+  "date": "2026-12-01",
+  "startedAt": "2026-12-01T02:04:54.036Z",
+  "finishedAt": "2026-12-01T02:07:57.694Z",
   "payer": "HVRJUKO2QDZW6UKADE7LYWQFMTT75537OPMYEWOTYIUFO4BB25TFL5IQMQ",
   "caps": {
     "perCallUsdc": "0.100000",
     "perDayUsdc": "3.000000"
   },
   "selection": {
-    "source": "https://facilitator.goplausible.xyz/discovery/resources (2807 items)",
-    "candidates": 11,
+    "source": "https://facilitator.goplausible.xyz/discovery/resources (2816 items)",
+    "candidates": 10,
     "excluded": {
+      "other_network_or_asset": 303,
       "price_over_cap": 294,
-      "other_network_or_asset": 302,
-      "stale": 2037,
+      "stale": 2063,
       "own_address": 1,
       "bad_url": 1,
-      "not_cheapest_on_host": 161
+      "not_cheapest_on_host": 144
     }
   },
   "totals": {
-    "rows": 11,
+    "rows": 10,
     "allow": 0,
-    "refuse": 11,
+    "refuse": 10,
     "skipped": 0,
     "unclear": 0,
     "paidUsdc": "0.000000"
   },
-  "completedAt": "2026-11-30T00:07:24.981Z",
+  "completedAt": "2026-12-01T02:07:42.548Z",
   "reconcile": {
-    "checkedAt": "2026-11-30T00:07:40.182Z",
+    "checkedAt": "2026-12-01T02:07:57.694Z",
     "status": "ok",
     "window": {
-      "from": "2026-11-30T00:04:25.170Z",
-      "to": "2026-11-30T00:07:40.027Z"
+      "from": "2026-12-01T02:02:54.036Z",
+      "to": "2026-12-01T02:07:57.604Z"
     },
     "transfers": 0,
     "onRows": 0,
@@ -46,7 +46,7 @@
   },
   "rows": [
     {
-      "at": "2026-11-30T00:06:40.406Z",
+      "at": "2026-12-01T02:05:02.734Z",
       "url": "https://agent402.tools/api/hash",
       "host": "agent402.tools",
       "method": "POST",
@@ -68,7 +68,7 @@
       "paid": false
     },
     {
-      "at": "2026-11-30T00:07:01.142Z",
+      "at": "2026-12-01T02:07:09.064Z",
       "url": "https://canix402-api.compx.io/positions/claimable?address=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAY5HFKQ",
       "host": "canix402-api.compx.io",
       "method": "GET",
@@ -82,29 +82,11 @@
       },
       "verdict": "REFUSE",
       "reason": "payment_failed",
-      "detail": "The operation was aborted due to timeout",
+      "detail": "status 524, no settlement receipt",
       "paid": false
     },
     {
-      "at": "2026-11-30T00:07:03.240Z",
-      "url": "https://api.agentwork.run/v1/pdf/info",
-      "host": "api.agentwork.run",
-      "method": "POST",
-      "input": "body {\"url\":\"https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf\"}",
-      "payTo": "PFHYLVHX77ANNQVF67LK6EVYB34D5VDIUOWLOL5SX367M366DBLOQQAOCA",
-      "priceUsdc": "0.002000",
-      "declared": {
-        "description": "PDF pre-check: is this URL a readable digital PDF? $0.001. Checks a public PDF before you pay for extraction: PDF version, page count, size, encryption, fonts (text vs scanned) and whether pdf/read w…",
-        "mimeType": "application/json",
-        "expectedKeys": []
-      },
-      "verdict": "REFUSE",
-      "reason": "payment_failed",
-      "detail": "status 402, no settlement receipt",
-      "paid": false
-    },
-    {
-      "at": "2026-11-30T00:07:11.229Z",
+      "at": "2026-12-01T02:07:16.090Z",
       "url": "https://amarok-api.compx.io/v1/alpha/portfolio/65GJKPMEYLR2C2GHFIAUKF2CFDE6IXDB3LUTOVJ424LBMMEWJ6UXCHCBZQ?address=65GJKPMEYLR2C2GHFIAUKF2CFDE6IXDB3LUTOVJ424LBMMEWJ6UXCHCBZQ",
       "host": "amarok-api.compx.io",
       "method": "GET",
@@ -122,7 +104,7 @@
       "paid": false
     },
     {
-      "at": "2026-11-30T00:07:12.379Z",
+      "at": "2026-12-01T02:07:17.656Z",
       "url": "https://api.algometrics.org/v1/metrics/microstructure",
       "host": "api.algometrics.org",
       "method": "GET",
@@ -140,7 +122,7 @@
       "paid": false
     },
     {
-      "at": "2026-11-30T00:07:13.830Z",
+      "at": "2026-12-01T02:07:19.034Z",
       "url": "https://api.sitelenz.online/v1/analyze/screenshots",
       "host": "api.sitelenz.online",
       "method": "POST",
@@ -158,7 +140,7 @@
       "paid": false
     },
     {
-      "at": "2026-11-30T00:07:19.255Z",
+      "at": "2026-12-01T02:07:26.450Z",
       "url": "https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
       "host": "pdc-pilot-endpoint.synergyblockchaintf.workers.dev",
       "method": "GET",
@@ -176,7 +158,7 @@
       "paid": false
     },
     {
-      "at": "2026-11-30T00:07:21.243Z",
+      "at": "2026-12-01T02:07:27.954Z",
       "url": "https://algorandtracker.com/x402/asa/0/activity",
       "host": "algorandtracker.com",
       "method": "GET",
@@ -194,7 +176,7 @@
       "paid": false
     },
     {
-      "at": "2026-11-30T00:07:21.887Z",
+      "at": "2026-12-01T02:07:28.306Z",
       "url": "https://api.validex.space/v1/validate/trust",
       "host": "api.validex.space",
       "method": "POST",
@@ -211,23 +193,25 @@
       "paid": false
     },
     {
-      "at": "2026-11-30T00:07:22.002Z",
-      "url": "https://ab.goplausible.xyz/api/coins",
-      "host": "ab.goplausible.xyz",
+      "at": "2026-12-01T02:07:29.232Z",
+      "url": "https://api.agentwork.run/v1/site/quick",
+      "host": "api.agentwork.run",
       "method": "POST",
-      "input": "(none)",
-      "payTo": "UTI7PAASILRDA3ISHY5M7J7LNRX2AIVQJWI7ZKCCGKVLMFD3VPR5PWSZ4I",
+      "input": "body {\"url\":\"https://example.com\"}",
+      "payTo": "PFHYLVHX77ANNQVF67LK6EVYB34D5VDIUOWLOL5SX367M366DBLOQQAOCA",
       "priceUsdc": "0.100000",
       "declared": {
-        "description": "A 0.1 USDC coin for Arcade Bazaar: 10 plays, on any cabinet."
+        "description": "Site intelligence (quick): metadata, security headers, content hashes and header-based tech hints for a public URL, $0.05 on Base ($0.10 Algorand). Optional extractive summary. Respects robots.txt; f…",
+        "mimeType": "application/json",
+        "expectedKeys": []
       },
       "verdict": "REFUSE",
-      "reason": "not_x402",
-      "detail": "expected 402, got 401",
+      "reason": "payment_failed",
+      "detail": "status 402, no settlement receipt",
       "paid": false
     },
     {
-      "at": "2026-11-30T00:07:24.980Z",
+      "at": "2026-12-01T02:07:42.547Z",
       "url": "https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20",
       "host": "api.synergybcpacific.com",
       "method": "GET",
@@ -248,14 +232,13 @@
   "attempts": [
     "POST https://agent402.tools/api/hash",
     "GET https://canix402-api.compx.io/positions/claimable?address=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAY5HFKQ",
-    "POST https://api.agentwork.run/v1/pdf/info",
     "GET https://amarok-api.compx.io/v1/alpha/portfolio/65GJKPMEYLR2C2GHFIAUKF2CFDE6IXDB3LUTOVJ424LBMMEWJ6UXCHCBZQ?address=65GJKPMEYLR2C2GHFIAUKF2CFDE6IXDB3LUTOVJ424LBMMEWJ6UXCHCBZQ",
     "GET https://api.algometrics.org/v1/metrics/microstructure",
     "POST https://api.sitelenz.online/v1/analyze/screenshots",
     "GET https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
     "GET https://algorandtracker.com/x402/asa/0/activity",
     "POST https://api.validex.space/v1/validate/trust",
-    "POST https://ab.goplausible.xyz/api/coins",
+    "POST https://api.agentwork.run/v1/site/quick",
     "GET https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20"
   ]
 }
