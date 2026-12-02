@@ -33,16 +33,17 @@
   },
   "completedAt": "2026-12-01T02:07:42.548Z",
   "reconcile": {
-    "checkedAt": "2026-12-01T02:07:57.694Z",
+    "checkedAt": "2026-12-02T02:20:38.831Z",
     "status": "ok",
     "window": {
       "from": "2026-12-01T02:02:54.036Z",
-      "to": "2026-12-01T02:07:57.604Z"
+      "to": "2026-12-01T04:07:57.694Z"
     },
     "transfers": 0,
     "onRows": 0,
     "recorded": [],
-    "unmatched": []
+    "unmatched": [],
+    "nextDayCheckedAt": "2026-12-02T02:20:38.831Z"
   },
   "rows": [
     {
