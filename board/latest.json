@@ -3,9 +3,9 @@
   "mode": "daily",
   "network": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73ktiC1qzkkit8=",
   "networkName": "mainnet",
-  "date": "2026-12-02",
-  "startedAt": "2026-12-02T02:20:38.551Z",
-  "finishedAt": "2026-12-02T02:21:54.023Z",
+  "date": "2026-12-03",
+  "startedAt": "2026-12-03T07:12:12.936Z",
+  "finishedAt": "2026-12-03T07:13:38.669Z",
   "payer": "HVRJUKO2QDZW6UKADE7LYWQFMTT75537OPMYEWOTYIUFO4BB25TFL5IQMQ",
   "caps": {
     "perCallUsdc": "0.100000",
@@ -31,13 +31,13 @@
     "unclear": 0,
     "paidUsdc": "0.000000"
   },
-  "completedAt": "2026-12-02T02:21:38.795Z",
+  "completedAt": "2026-12-03T07:13:23.457Z",
   "reconcile": {
-    "checkedAt": "2026-12-02T02:21:54.023Z",
+    "checkedAt": "2026-12-03T07:13:38.669Z",
     "status": "ok",
     "window": {
-      "from": "2026-12-02T02:18:38.551Z",
-      "to": "2026-12-02T02:21:53.837Z"
+      "from": "2026-12-03T07:10:12.936Z",
+      "to": "2026-12-03T07:13:38.515Z"
     },
     "transfers": 0,
     "onRows": 0,
@@ -46,7 +46,7 @@
   },
   "rows": [
     {
-      "at": "2026-12-02T02:20:53.599Z",
+      "at": "2026-12-03T07:12:30.863Z",
       "url": "https://agent402.tools/api/hash",
       "host": "agent402.tools",
       "method": "POST",
@@ -68,7 +68,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-02T02:21:14.323Z",
+      "at": "2026-12-03T07:12:51.531Z",
       "url": "https://canix402-api.compx.io/positions/claimable?address=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAY5HFKQ",
       "host": "canix402-api.compx.io",
       "method": "GET",
@@ -86,7 +86,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-02T02:21:15.257Z",
+      "at": "2026-12-03T07:12:52.862Z",
       "url": "https://api.sitelenz.online/v1/analyze/seo",
       "host": "api.sitelenz.online",
       "method": "POST",
@@ -104,7 +104,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-02T02:21:26.324Z",
+      "at": "2026-12-03T07:13:05.708Z",
       "url": "https://amarok-api.compx.io/v1/alpha/portfolio/65GJKPMEYLR2C2GHFIAUKF2CFDE6IXDB3LUTOVJ424LBMMEWJ6UXCHCBZQ?address=65GJKPMEYLR2C2GHFIAUKF2CFDE6IXDB3LUTOVJ424LBMMEWJ6UXCHCBZQ",
       "host": "amarok-api.compx.io",
       "method": "GET",
@@ -122,7 +122,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-02T02:21:33.127Z",
+      "at": "2026-12-03T07:13:12.013Z",
       "url": "https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
       "host": "pdc-pilot-endpoint.synergyblockchaintf.workers.dev",
       "method": "GET",
@@ -140,7 +140,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-02T02:21:35.089Z",
+      "at": "2026-12-03T07:13:14.423Z",
       "url": "https://algorandtracker.com/x402/asa/0/activity",
       "host": "algorandtracker.com",
       "method": "GET",
@@ -158,7 +158,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-02T02:21:36.017Z",
+      "at": "2026-12-03T07:13:15.122Z",
       "url": "https://api.validex.space/v1/validate/security",
       "host": "api.validex.space",
       "method": "POST",
@@ -175,7 +175,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-02T02:21:38.794Z",
+      "at": "2026-12-03T07:13:23.457Z",
       "url": "https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20",
       "host": "api.synergybcpacific.com",
       "method": "GET",
