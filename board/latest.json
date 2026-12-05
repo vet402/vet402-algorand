@@ -3,9 +3,9 @@
   "mode": "daily",
   "network": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73ktiC1qzkkit8=",
   "networkName": "mainnet",
-  "date": "2026-12-04",
-  "startedAt": "2026-12-04T14:47:54.082Z",
-  "finishedAt": "2026-12-04T14:49:13.193Z",
+  "date": "2026-12-05",
+  "startedAt": "2026-12-05T00:54:15.605Z",
+  "finishedAt": "2026-12-05T00:55:28.286Z",
   "payer": "HVRJUKO2QDZW6UKADE7LYWQFMTT75537OPMYEWOTYIUFO4BB25TFL5IQMQ",
   "caps": {
     "perCallUsdc": "0.100000",
@@ -15,12 +15,12 @@
     "source": "https://facilitator.goplausible.xyz/discovery/resources (2830 items)",
     "candidates": 9,
     "excluded": {
-      "other_network_or_asset": 303,
       "price_over_cap": 294,
-      "stale": 2067,
+      "other_network_or_asset": 303,
+      "stale": 2069,
       "own_address": 1,
       "bad_url": 1,
-      "not_cheapest_on_host": 155
+      "not_cheapest_on_host": 153
     }
   },
   "totals": {
@@ -31,13 +31,13 @@
     "unclear": 0,
     "paidUsdc": "0.000000"
   },
-  "completedAt": "2026-12-04T14:48:57.951Z",
+  "completedAt": "2026-12-05T00:55:13.114Z",
   "reconcile": {
-    "checkedAt": "2026-12-04T14:49:13.192Z",
+    "checkedAt": "2026-12-05T00:55:28.286Z",
     "status": "ok",
     "window": {
-      "from": "2026-12-04T14:45:54.082Z",
-      "to": "2026-12-04T14:49:13.010Z"
+      "from": "2026-12-05T00:52:15.605Z",
+      "to": "2026-12-05T00:55:28.147Z"
     },
     "transfers": 0,
     "onRows": 0,
@@ -46,7 +46,7 @@
   },
   "rows": [
     {
-      "at": "2026-12-04T14:48:07.665Z",
+      "at": "2026-12-05T00:54:26.485Z",
       "url": "https://agent402.tools/api/hash",
       "host": "agent402.tools",
       "method": "POST",
@@ -68,7 +68,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-04T14:48:28.304Z",
+      "at": "2026-12-05T00:54:47.016Z",
       "url": "https://canix402-api.compx.io/positions/claimable?address=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAY5HFKQ",
       "host": "canix402-api.compx.io",
       "method": "GET",
@@ -86,7 +86,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-04T14:48:29.319Z",
+      "at": "2026-12-05T00:54:47.668Z",
       "url": "https://api.sitelenz.online/v1/analyze/seo",
       "host": "api.sitelenz.online",
       "method": "POST",
@@ -104,7 +104,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-04T14:48:44.035Z",
+      "at": "2026-12-05T00:55:01.615Z",
       "url": "https://amarok-api.compx.io/v1/alpha/portfolio/65GJKPMEYLR2C2GHFIAUKF2CFDE6IXDB3LUTOVJ424LBMMEWJ6UXCHCBZQ?address=65GJKPMEYLR2C2GHFIAUKF2CFDE6IXDB3LUTOVJ424LBMMEWJ6UXCHCBZQ",
       "host": "amarok-api.compx.io",
       "method": "GET",
@@ -122,7 +122,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-04T14:48:45.896Z",
+      "at": "2026-12-05T00:55:03.526Z",
       "url": "https://api.algometrics.org/v1/metrics/microstructure",
       "host": "api.algometrics.org",
       "method": "GET",
@@ -140,7 +140,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-04T14:48:47.397Z",
+      "at": "2026-12-05T00:55:04.248Z",
       "url": "https://nexus-x402-shop.vercel.app/v1/preflight?address=T6IVURRNR2CDTPVHZLLBLFPEEYW73RQGOPQTIQRBT5ABFZPF7CQIUUYFBQ",
       "host": "nexus-x402-shop.vercel.app",
       "method": "GET",
@@ -148,7 +148,7 @@
       "payTo": "T6IVURRNR2CDTPVHZLLBLFPEEYW73RQGOPQTIQRBT5ABFZPF7CQIUUYFBQ",
       "priceUsdc": "0.010000",
       "declared": {
-        "description": "Preflight: will a USDC transfer to this address land?",
+        "description": "Check an Algorand address before paying it USDC: can it receive USDC (opted in, not frozen, not rekeyed)? Returns yes or no with reasons.",
         "mimeType": "application/json",
         "expectedKeys": []
       },
@@ -158,7 +158,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-04T14:48:54.452Z",
+      "at": "2026-12-05T00:55:09.700Z",
       "url": "https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
       "host": "pdc-pilot-endpoint.synergyblockchaintf.workers.dev",
       "method": "GET",
@@ -176,7 +176,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-04T14:48:55.622Z",
+      "at": "2026-12-05T00:55:10.333Z",
       "url": "https://api.validex.space/v1/validate/engineering",
       "host": "api.validex.space",
       "method": "POST",
@@ -193,7 +193,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-04T14:48:57.951Z",
+      "at": "2026-12-05T00:55:13.113Z",
       "url": "https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20",
       "host": "api.synergybcpacific.com",
       "method": "GET",
