@@ -134,7 +134,7 @@ function setup(o: { cfg?: AppConfig; state?: SellerState; guard?: SpendGuard; se
   const state = o.state ?? sellerState();
   const deps = sellerDeps(trace, state);
   const catalog = o.catalog ?? catalogOf([]);
-  const app = createApp(cfg, { payTo: VET402, probeDeps: deps, guard: o.guard ?? guardFor(cfg), facilitator: o.facilitator ?? fakeFacilitator(trace, o.settleOk ?? true), catalog });
+  const app = createApp(cfg, { payTo: VET402, probeDeps: deps, guard: o.guard ?? guardFor(cfg), facilitator: o.facilitator ?? fakeFacilitator(trace, o.settleOk ?? true), catalog, buyEnabled: true });
   return { app, trace, state, deps, cfg, catalog };
 }
 
@@ -723,4 +723,15 @@ test("/activity regression: a purchase's seller payment is not taken by an earli
   assert.deepEqual(r.notCounted, []);
   assert.equal(r.unmatchedPayouts.length, 0);
   assert.equal(r.totals.customers.payments, 2);
+});
+
+test("/v1/buy is paused by default and takes no payment (2026-12-07)", async () => {
+  const cfg = loadConfig({ ...process.env, NETWORK: "testnet" } as NodeJS.ProcessEnv);
+  const app = createApp(cfg, { payTo: VET402, probeDeps: {} as never, guard: guardFor(cfg), facilitator: fakeFacilitator([], true), catalog: undefined as never });
+  const res = await app.request("/v1/buy?url=https://seller.example/x");
+  assert.equal(res.status, 410);
+  const body = (await res.json()) as { reason: string; charged: boolean };
+  assert.equal(body.reason, "buy_paused");
+  assert.equal(body.charged, false);
+  assert.equal(res.headers.get("payment-required"), null);
 });

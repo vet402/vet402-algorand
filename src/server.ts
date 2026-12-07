@@ -99,6 +99,8 @@ export interface AppDeps {
   tryBoard?: { load?: BoardLoader; file?: string };
   /** /v1/buy first purchase at cost: has this address never paid payTo? Default: the indexer (neverPaidVet402). */
   firstPurchase?: (address: string) => Promise<boolean>;
+  /** Turns /v1/buy on (tests). In production it stays paused unless VET402_BUY_ENABLED=1 (2026-12-07). */
+  buyEnabled?: boolean;
 }
 
 /**
@@ -348,13 +350,30 @@ export function createApp(cfg: AppConfig, deps: AppDeps) {
   if (deps.cert) registerCert(app, deps.cert.reader); // free: GET /cert/:id, /cert/:id/badge.svg (before the payment middleware)
   registerSeller(app, cfg); // free: GET /seller/:host, /badge/:host.svg (before the payment middleware)
   registerVerdictLookup(app, cfg, resourceServer, deps.payTo); // paid, own settle-first: GET /v1/verdict (pays no seller)
-  registerBuy(app, cfg, resourceServer, {
-    payTo: deps.payTo,
-    guard: deps.guard,
-    probeDeps,
-    catalog,
-    firstPurchase: deps.firstPurchase ?? ((address) => neverPaidVet402({ indexerUrl: cfg.indexerUrl, asaId: cfg.usdcAsaId, payTo: deps.payTo, address })),
-  }); // GET|POST /v1/buy, own settle-first middleware (buy.ts)
+  // 2026-12-07: /v1/buy is paused. It takes the customer's USDC and pays the seller from vet402's wallet, which is a
+  // payment on someone else's behalf. It stays off until that shape is reviewed. VET402_BUY_ENABLED=1 turns it back on.
+  if (process.env.VET402_BUY_ENABLED === "1" || deps.buyEnabled === true) {
+    registerBuy(app, cfg, resourceServer, {
+      payTo: deps.payTo,
+      guard: deps.guard,
+      probeDeps,
+      catalog,
+      firstPurchase: deps.firstPurchase ?? ((address) => neverPaidVet402({ indexerUrl: cfg.indexerUrl, asaId: cfg.usdcAsaId, payTo: deps.payTo, address })),
+    }); // GET|POST /v1/buy, own settle-first middleware (buy.ts)
+  } else {
+    app.all("/v1/buy", (c) =>
+      c.json(
+        {
+          verdict: "REFUSE",
+          reason: "buy_paused",
+          charged: false,
+          detail: "/v1/buy is paused and takes no payment. /v1/check still checks a seller before you pay it yourself.",
+        },
+        410,
+        { "cache-control": "no-store" },
+      ),
+    );
+  }
 
   app.use(
     settleFirstMiddleware(httpServer, {
