@@ -100,7 +100,7 @@ export function snapApp(env: NodeJS.ProcessEnv = {}, trace: string[] = [], settl
   process.env.BOARD_REMOTE = "off";
   const cfg = loadConfig({ ALLOW_PRIVATE_TARGETS: "1", ...env });
   const guard = new LocalSpendGuard(new SpendLedger(cfg.maxPerCallAtomic, cfg.maxPerDayAtomic));
-  const app = createApp(cfg, { payTo: SNAP_VET402, probeDeps: snapSellerDeps(trace), guard, facilitator: snapFacilitator(trace, settleOk), catalog: snapCatalog });
+  const app = createApp(cfg, { payTo: SNAP_VET402, probeDeps: snapSellerDeps(trace), guard, facilitator: snapFacilitator(trace, settleOk), catalog: snapCatalog, buyEnabled: true });
   return { cfg, app, trace };
 }
 

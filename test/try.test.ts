@@ -134,6 +134,7 @@ function setup(o: { trial?: boolean; algo?: () => Promise<bigint>; perDay?: bigi
   const census = board(o.census ?? [row(`${HOST}/honest`)]);
   // /try reads the board through the shared loader: point it at in-memory files.
   const app = createApp(cfg, {
+    buyEnabled: true,
     payTo: VET402,
     probeDeps: sellerDeps(seen, { amount: o.amount, payTo: o.payTo }),
     guard: new LocalSpendGuard(new SpendLedger(cfg.maxPerCallAtomic, cfg.maxPerDayAtomic)),
@@ -303,6 +304,7 @@ test("trial: private targets are refused when not allowed, only POST /try/run wi
   const cfg = loadConfig({}); // private addresses not allowed
   const seen: Seen = { looks: [], mainPaid: [], trialPaid: [] };
   const app = createApp(cfg, {
+    buyEnabled: true,
     payTo: VET402,
     probeDeps: sellerDeps(seen),
     guard: new LocalSpendGuard(new SpendLedger(cfg.maxPerCallAtomic, cfg.maxPerDayAtomic)),
@@ -324,6 +326,7 @@ test("trial wallet must be separate from vet402's payTo and payer", () => {
   for (const address of [VET402, PAYER]) {
     assert.throws(() =>
       createApp(cfg, {
+    buyEnabled: true,
         payTo: VET402,
         probeDeps: sellerDeps({ looks: [], mainPaid: [], trialPaid: [] }),
         guard: new LocalSpendGuard(new SpendLedger(cfg.maxPerCallAtomic, cfg.maxPerDayAtomic)),
@@ -425,6 +428,7 @@ function buyApp(paid: Set<string>) {
   const deps = sellerDeps(seen);
   deps.paidFetch = trialPaidFetch(seen); // the seller is paid by vet402's payer here
   const app = createApp(cfg, {
+    buyEnabled: true,
     payTo: BUY_PAYTO,
     probeDeps: deps,
     guard: new LocalSpendGuard(new SpendLedger(cfg.maxPerCallAtomic, cfg.maxPerDayAtomic)),
@@ -586,6 +590,7 @@ test("trial over HTTP: a seller answering HTML gets its markup back as a JSON st
   const seen: Seen = { looks: [], mainPaid: [], trialPaid: [] };
   const cfg = baseCfg();
   const app = createApp(cfg, {
+    buyEnabled: true,
     payTo: VET402,
     probeDeps: sellerDeps(seen),
     guard: new LocalSpendGuard(new SpendLedger(cfg.maxPerCallAtomic, cfg.maxPerDayAtomic)),
@@ -629,6 +634,7 @@ test("first people: a handle listed in TRY_HIDDEN_HANDLES is not shown", async (
   const cfg = baseCfg();
   const store = new MemoryTrialStore();
   const app = createApp(cfg, {
+    buyEnabled: true,
     payTo: VET402,
     probeDeps: sellerDeps(seen),
     guard: new LocalSpendGuard(new SpendLedger(cfg.maxPerCallAtomic, cfg.maxPerDayAtomic)),
@@ -710,6 +716,7 @@ function pubSetup(o: { censusPayTo?: string; acceptPayTo?: string; extraRows?: B
   const store = new MemoryTrialStore();
   const census = board([row(`${PUB}/listed`, { payTo: o.censusPayTo ?? SELLER }), row(`${PUB}/other`, { payTo: SELLER }), ...(o.extraRows ?? [])]);
   const app = createApp(cfg, {
+    buyEnabled: true,
     payTo: VET402,
     probeDeps: deps,
     guard: new LocalSpendGuard(new SpendLedger(cfg.maxPerCallAtomic, cfg.maxPerDayAtomic)),
@@ -809,6 +816,7 @@ test("BASE_ACCEPT on: the first purchase at cost is on the Algorand accept only;
   const deps = sellerDeps(seen);
   deps.paidFetch = trialPaidFetch(seen);
   const app = createApp(cfg, {
+    buyEnabled: true,
     payTo: BUY_PAYTO,
     probeDeps: deps,
     guard: new LocalSpendGuard(new SpendLedger(cfg.maxPerCallAtomic, cfg.maxPerDayAtomic)),
