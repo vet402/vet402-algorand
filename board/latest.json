@@ -3,21 +3,21 @@
   "mode": "daily",
   "network": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73ktiC1qzkkit8=",
   "networkName": "mainnet",
-  "date": "2026-12-09",
-  "startedAt": "2026-12-09T03:42:40.301Z",
-  "finishedAt": "2026-12-09T03:43:53.099Z",
+  "date": "2026-12-10",
+  "startedAt": "2026-12-10T03:02:03.520Z",
+  "finishedAt": "2026-12-10T03:02:45.436Z",
   "payer": "HVRJUKO2QDZW6UKADE7LYWQFMTT75537OPMYEWOTYIUFO4BB25TFL5IQMQ",
   "caps": {
     "perCallUsdc": "0.100000",
     "perDayUsdc": "3.000000"
   },
   "selection": {
-    "source": "https://facilitator.goplausible.xyz/discovery/resources (2855 items)",
+    "source": "https://facilitator.goplausible.xyz/discovery/resources (2856 items)",
     "candidates": 10,
     "excluded": {
-      "other_network_or_asset": 308,
       "price_over_cap": 295,
-      "stale": 2101,
+      "other_network_or_asset": 308,
+      "stale": 2102,
       "own_address": 1,
       "bad_url": 1,
       "not_cheapest_on_host": 139
@@ -26,18 +26,18 @@
   "totals": {
     "rows": 10,
     "allow": 0,
-    "refuse": 10,
+    "refuse": 9,
     "skipped": 0,
-    "unclear": 0,
+    "unclear": 1,
     "paidUsdc": "0.000000"
   },
-  "completedAt": "2026-12-09T03:43:37.883Z",
+  "completedAt": "2026-12-10T03:02:30.315Z",
   "reconcile": {
-    "checkedAt": "2026-12-09T03:43:53.099Z",
+    "checkedAt": "2026-12-10T03:02:45.436Z",
     "status": "ok",
     "window": {
-      "from": "2026-12-09T03:40:40.301Z",
-      "to": "2026-12-09T03:43:52.940Z"
+      "from": "2026-12-10T03:00:03.520Z",
+      "to": "2026-12-10T03:02:45.360Z"
     },
     "transfers": 0,
     "onRows": 0,
@@ -46,7 +46,28 @@
   },
   "rows": [
     {
-      "at": "2026-12-09T03:42:54.152Z",
+      "at": "2026-12-10T03:02:11.072Z",
+      "url": "https://nexus.websystems.co/v1/verify-receipts",
+      "host": "nexus.websystems.co",
+      "method": "POST",
+      "input": "body {\"receipts\":[{\"attestation_hash\":\"c5fda6c6badcfdb1c7016928450066c96a4ed91b47108f1266dc847085098d27\",\"manifest_hash\":\"f7360056a2d624a08a6600…",
+      "payTo": "T6IVURRNR2CDTPVHZLLBLFPEEYW73RQGOPQTIQRBT5ABFZPF7CQIUUYFBQ",
+      "priceUsdc": "0.100000",
+      "declared": {
+        "description": "Verify signed command-attestation receipts. POST JSON {receipts: one receipt, an array, or a bundle; expected_public_key: your pinned key (strongly advised); stale_threshold_hours: default 24}. Up to…"
+      },
+      "verdict": "REFUSE",
+      "reason": "placeholder_unfillable",
+      "detail": "the seller's example input has a placeholder vet402 does not make up (receipts[0].signed_with, receipts[0].signature, expected_public_key): not sent, not paid",
+      "unfillable": [
+        "receipts[0].signed_with",
+        "receipts[0].signature",
+        "expected_public_key"
+      ],
+      "paid": false
+    },
+    {
+      "at": "2026-12-10T03:02:11.945Z",
       "url": "https://algorand-indexer.xyz/api/v1/queries/results/e8q7vn1t-ZGA2ckILWj3EQx_ylOfcUgJ/unlock",
       "host": "algorand-indexer.xyz",
       "method": "POST",
@@ -64,7 +85,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-09T03:42:55.121Z",
+      "at": "2026-12-10T03:02:14.976Z",
       "url": "https://agent402.tools/api/hash",
       "host": "agent402.tools",
       "method": "POST",
@@ -86,7 +107,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-09T03:43:15.741Z",
+      "at": "2026-12-10T03:02:15.053Z",
       "url": "https://canix402-api.compx.io/positions/claimable?address=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAY5HFKQ",
       "host": "canix402-api.compx.io",
       "method": "GET",
@@ -94,17 +115,15 @@
       "payTo": "3Y2V6ODUVUGM4TXOEXY65YLMKMVLG4PB3GSOXDCJDE4X5YQA5JA3P2FHAQ",
       "priceUsdc": "0.001000",
       "declared": {
-        "description": "canix402 claimable DeFi rewards endpoint",
-        "mimeType": "application/json",
-        "expectedKeys": []
+        "description": "canix402 claimable DeFi rewards endpoint"
       },
       "verdict": "REFUSE",
-      "reason": "payment_failed",
-      "detail": "The operation was aborted due to timeout",
+      "reason": "not_x402",
+      "detail": "expected 402, got 530",
       "paid": false
     },
     {
-      "at": "2026-12-09T03:43:26.030Z",
+      "at": "2026-12-10T03:02:15.198Z",
       "url": "https://amarok-api.compx.io/v1/alpha/portfolio/65GJKPMEYLR2C2GHFIAUKF2CFDE6IXDB3LUTOVJ424LBMMEWJ6UXCHCBZQ?address=65GJKPMEYLR2C2GHFIAUKF2CFDE6IXDB3LUTOVJ424LBMMEWJ6UXCHCBZQ",
       "host": "amarok-api.compx.io",
       "method": "GET",
@@ -112,17 +131,15 @@
       "payTo": "R3CUFK5EMFJSHV5TEXMBJOCASYHORZ2F7QCPPVCRWRWVDL5WNLSDOIEHBU",
       "priceUsdc": "0.005000",
       "declared": {
-        "description": "Amarok portfolio by address",
-        "mimeType": "application/json",
-        "expectedKeys": []
+        "description": "Amarok portfolio by address"
       },
       "verdict": "REFUSE",
-      "reason": "payment_failed",
-      "detail": "status 500, no settlement receipt",
+      "reason": "not_x402",
+      "detail": "expected 402, got 530",
       "paid": false
     },
     {
-      "at": "2026-12-09T03:43:26.861Z",
+      "at": "2026-12-10T03:02:16.841Z",
       "url": "https://api.algometrics.org/v1/metrics/microstructure",
       "host": "api.algometrics.org",
       "method": "GET",
@@ -140,7 +157,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-09T03:43:26.901Z",
+      "at": "2026-12-10T03:02:16.893Z",
       "url": "https://nexus-x402-shop.vercel.app/v1/preflight?address=T6IVURRNR2CDTPVHZLLBLFPEEYW73RQGOPQTIQRBT5ABFZPF7CQIUUYFBQ",
       "host": "nexus-x402-shop.vercel.app",
       "method": "GET",
@@ -156,7 +173,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-09T03:43:32.579Z",
+      "at": "2026-12-10T03:02:27.360Z",
       "url": "https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
       "host": "pdc-pilot-endpoint.synergyblockchaintf.workers.dev",
       "method": "GET",
@@ -174,7 +191,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-09T03:43:33.539Z",
+      "at": "2026-12-10T03:02:27.950Z",
       "url": "https://aupm.fyi/v1/attest/lockfile",
       "host": "aupm.fyi",
       "method": "POST",
@@ -190,24 +207,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-09T03:43:35.073Z",
-      "url": "https://api.validex.space/v1/validate/engineering",
-      "host": "api.validex.space",
-      "method": "POST",
-      "input": "body {\"target\":\"stripe.com\"}",
-      "payTo": "GGQONOVC3OCAFO3ROR5TPFUKWDPXIN5TDKRT7QPUVGZWEMLIYBWHBPMZGU",
-      "priceUsdc": "0.080000",
-      "declared": {
-        "description": "Analyzes public GitHub repository activity, commit frequency, contributor diversity, release cadence, and OSV known vulnerabilities.",
-        "expectedKeys": []
-      },
-      "verdict": "REFUSE",
-      "reason": "payment_failed",
-      "detail": "status 402, no settlement receipt",
-      "paid": false
-    },
-    {
-      "at": "2026-12-09T03:43:37.882Z",
+      "at": "2026-12-10T03:02:30.314Z",
       "url": "https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20",
       "host": "api.synergybcpacific.com",
       "method": "GET",
@@ -234,7 +234,6 @@
     "GET https://nexus-x402-shop.vercel.app/v1/preflight?address=T6IVURRNR2CDTPVHZLLBLFPEEYW73RQGOPQTIQRBT5ABFZPF7CQIUUYFBQ",
     "GET https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
     "POST https://aupm.fyi/v1/attest/lockfile",
-    "POST https://api.validex.space/v1/validate/engineering",
     "GET https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20"
   ]
 }
