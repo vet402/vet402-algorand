@@ -3,9 +3,9 @@
   "mode": "daily",
   "network": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73ktiC1qzkkit8=",
   "networkName": "mainnet",
-  "date": "2026-12-11",
-  "startedAt": "2026-12-11T05:53:05.165Z",
-  "finishedAt": "2026-12-11T05:53:43.313Z",
+  "date": "2026-12-12",
+  "startedAt": "2026-12-12T05:52:53.166Z",
+  "finishedAt": "2026-12-12T05:53:41.865Z",
   "payer": "HVRJUKO2QDZW6UKADE7LYWQFMTT75537OPMYEWOTYIUFO4BB25TFL5IQMQ",
   "caps": {
     "perCallUsdc": "0.100000",
@@ -31,13 +31,13 @@
     "unclear": 1,
     "paidUsdc": "0.000000"
   },
-  "completedAt": "2026-12-11T05:53:28.166Z",
+  "completedAt": "2026-12-12T05:53:26.661Z",
   "reconcile": {
-    "checkedAt": "2026-12-11T05:53:43.313Z",
+    "checkedAt": "2026-12-12T05:53:41.865Z",
     "status": "ok",
     "window": {
-      "from": "2026-12-11T05:51:05.165Z",
-      "to": "2026-12-11T05:53:43.215Z"
+      "from": "2026-12-12T05:50:53.166Z",
+      "to": "2026-12-12T05:53:41.722Z"
     },
     "transfers": 0,
     "onRows": 0,
@@ -46,11 +46,11 @@
   },
   "rows": [
     {
-      "at": "2026-12-11T05:53:13.593Z",
+      "at": "2026-12-12T05:53:03.111Z",
       "url": "https://nexus.websystems.co/v1/verify-receipts",
       "host": "nexus.websystems.co",
       "method": "POST",
-      "input": "body {\"receipts\":[{\"attestation_hash\":\"ab596437292d8a9c43eacc99d65c84a60d41df13df5cf9e64412974838371b36\",\"manifest_hash\":\"ec9a9532ac91f8580183f9…",
+      "input": "body {\"receipts\":[{\"attestation_hash\":\"e6a2dbc83b0a8790c0c03542647e2d47264defe336dcf4b696fdd4ebca92cdf0\",\"manifest_hash\":\"07e2ac712ea8ade589e3b5…",
       "payTo": "T6IVURRNR2CDTPVHZLLBLFPEEYW73RQGOPQTIQRBT5ABFZPF7CQIUUYFBQ",
       "priceUsdc": "0.100000",
       "declared": {
@@ -67,7 +67,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-11T05:53:14.299Z",
+      "at": "2026-12-12T05:53:03.924Z",
       "url": "https://algorand-indexer.xyz/api/v1/queries/results/e8q7vn1t-ZGA2ckILWj3EQx_ylOfcUgJ/unlock",
       "host": "algorand-indexer.xyz",
       "method": "POST",
@@ -85,7 +85,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-11T05:53:16.208Z",
+      "at": "2026-12-12T05:53:05.999Z",
       "url": "https://agent402.tools/api/hash",
       "host": "agent402.tools",
       "method": "POST",
@@ -107,7 +107,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-11T05:53:16.294Z",
+      "at": "2026-12-12T05:53:06.062Z",
       "url": "https://canix402-api.compx.io/positions/claimable?address=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAY5HFKQ",
       "host": "canix402-api.compx.io",
       "method": "GET",
@@ -123,7 +123,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-11T05:53:16.370Z",
+      "at": "2026-12-12T05:53:06.165Z",
       "url": "https://amarok-api.compx.io/v1/alpha/portfolio/65GJKPMEYLR2C2GHFIAUKF2CFDE6IXDB3LUTOVJ424LBMMEWJ6UXCHCBZQ?address=65GJKPMEYLR2C2GHFIAUKF2CFDE6IXDB3LUTOVJ424LBMMEWJ6UXCHCBZQ",
       "host": "amarok-api.compx.io",
       "method": "GET",
@@ -139,7 +139,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-11T05:53:17.376Z",
+      "at": "2026-12-12T05:53:06.884Z",
       "url": "https://api.algometrics.org/v1/metrics/microstructure",
       "host": "api.algometrics.org",
       "method": "GET",
@@ -157,7 +157,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-11T05:53:25.860Z",
+      "at": "2026-12-12T05:53:22.435Z",
       "url": "https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
       "host": "pdc-pilot-endpoint.synergyblockchaintf.workers.dev",
       "method": "GET",
@@ -175,7 +175,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-11T05:53:26.301Z",
+      "at": "2026-12-12T05:53:23.266Z",
       "url": "https://aupm.fyi/v1/attest/lockfile",
       "host": "aupm.fyi",
       "method": "POST",
@@ -191,7 +191,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-11T05:53:27.983Z",
+      "at": "2026-12-12T05:53:26.538Z",
       "url": "https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20",
       "host": "api.synergybcpacific.com",
       "method": "GET",
@@ -209,7 +209,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-11T05:53:28.165Z",
+      "at": "2026-12-12T05:53:26.659Z",
       "url": "https://nexus-x402-shop.vercel.app/v1/invoice-check?d=eyJyb2xlIjoiYnV5ZXIiLCJkb2N1bWVudCI6eyJudW1iZXIiOiJJTlYtMSIsImxpbmVzIjpbeyJpdGVtX2NvZGUiOiJBMSIsInF0eSI6IjIiLCJ1b20iOiJFQSIsInVuaXRfcHJpY2UiOiI1LjAwIiwibGluZV90b3RhbCI6IjEwLjAwIn1dfSwiYWdyZWVkX3ByaWNlcyI6W3siaXRlbV9jb2RlIjoiQTEiLCJ1b20iOiJFQSIsInByaWNlIjoiNC41MCJ9XX0",
       "host": "nexus-x402-shop.vercel.app",
       "method": "GET",
