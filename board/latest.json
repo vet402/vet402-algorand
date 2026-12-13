@@ -3,9 +3,9 @@
   "mode": "daily",
   "network": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73ktiC1qzkkit8=",
   "networkName": "mainnet",
-  "date": "2026-12-12",
-  "startedAt": "2026-12-12T05:52:53.166Z",
-  "finishedAt": "2026-12-12T05:53:41.865Z",
+  "date": "2026-12-13",
+  "startedAt": "2026-12-13T04:27:02.531Z",
+  "finishedAt": "2026-12-13T04:27:40.830Z",
   "payer": "HVRJUKO2QDZW6UKADE7LYWQFMTT75537OPMYEWOTYIUFO4BB25TFL5IQMQ",
   "caps": {
     "perCallUsdc": "0.100000",
@@ -13,31 +13,31 @@
   },
   "selection": {
     "source": "https://facilitator.goplausible.xyz/discovery/resources (2856 items)",
-    "candidates": 10,
+    "candidates": 7,
     "excluded": {
-      "price_over_cap": 295,
       "other_network_or_asset": 308,
-      "stale": 2105,
+      "price_over_cap": 295,
+      "stale": 2109,
       "own_address": 1,
       "bad_url": 1,
-      "not_cheapest_on_host": 136
+      "not_cheapest_on_host": 135
     }
   },
   "totals": {
-    "rows": 10,
+    "rows": 7,
     "allow": 0,
-    "refuse": 9,
+    "refuse": 6,
     "skipped": 0,
     "unclear": 1,
     "paidUsdc": "0.000000"
   },
-  "completedAt": "2026-12-12T05:53:26.661Z",
+  "completedAt": "2026-12-13T04:27:25.544Z",
   "reconcile": {
-    "checkedAt": "2026-12-12T05:53:41.865Z",
+    "checkedAt": "2026-12-13T04:27:40.830Z",
     "status": "ok",
     "window": {
-      "from": "2026-12-12T05:50:53.166Z",
-      "to": "2026-12-12T05:53:41.722Z"
+      "from": "2026-12-13T04:25:02.531Z",
+      "to": "2026-12-13T04:27:40.594Z"
     },
     "transfers": 0,
     "onRows": 0,
@@ -46,11 +46,11 @@
   },
   "rows": [
     {
-      "at": "2026-12-12T05:53:03.111Z",
+      "at": "2026-12-13T04:27:15.167Z",
       "url": "https://nexus.websystems.co/v1/verify-receipts",
       "host": "nexus.websystems.co",
       "method": "POST",
-      "input": "body {\"receipts\":[{\"attestation_hash\":\"e6a2dbc83b0a8790c0c03542647e2d47264defe336dcf4b696fdd4ebca92cdf0\",\"manifest_hash\":\"07e2ac712ea8ade589e3b5…",
+      "input": "body {\"receipts\":[{\"attestation_hash\":\"1e4b9bff9221009694bda464d77e653f8c2314812a132741f6b584850698fa53\",\"manifest_hash\":\"589955a78df2359dc87370…",
       "payTo": "T6IVURRNR2CDTPVHZLLBLFPEEYW73RQGOPQTIQRBT5ABFZPF7CQIUUYFBQ",
       "priceUsdc": "0.100000",
       "declared": {
@@ -67,25 +67,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-12T05:53:03.924Z",
-      "url": "https://algorand-indexer.xyz/api/v1/queries/results/e8q7vn1t-ZGA2ckILWj3EQx_ylOfcUgJ/unlock",
-      "host": "algorand-indexer.xyz",
-      "method": "POST",
-      "input": "body {\"payment_signature\":\"\"}",
-      "payTo": "X4O2W7XDNXAMPWAURGGL4VDJMZTCO2EDOH7NPWBKFBKOTJQVPUYR5FRAMI",
-      "priceUsdc": "0.000100",
-      "declared": {
-        "description": "Unlock analytics query results (x402 hop-equivalent payment)",
-        "mimeType": "application/json",
-        "expectedKeys": []
-      },
-      "verdict": "REFUSE",
-      "reason": "payment_failed",
-      "detail": "status 401, no settlement receipt",
-      "paid": false
-    },
-    {
-      "at": "2026-12-12T05:53:05.999Z",
+      "at": "2026-12-13T04:27:16.739Z",
       "url": "https://agent402.tools/api/hash",
       "host": "agent402.tools",
       "method": "POST",
@@ -107,7 +89,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-12T05:53:06.062Z",
+      "at": "2026-12-13T04:27:16.828Z",
       "url": "https://canix402-api.compx.io/positions/claimable?address=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAY5HFKQ",
       "host": "canix402-api.compx.io",
       "method": "GET",
@@ -123,7 +105,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-12T05:53:06.165Z",
+      "at": "2026-12-13T04:27:16.942Z",
       "url": "https://amarok-api.compx.io/v1/alpha/portfolio/65GJKPMEYLR2C2GHFIAUKF2CFDE6IXDB3LUTOVJ424LBMMEWJ6UXCHCBZQ?address=65GJKPMEYLR2C2GHFIAUKF2CFDE6IXDB3LUTOVJ424LBMMEWJ6UXCHCBZQ",
       "host": "amarok-api.compx.io",
       "method": "GET",
@@ -139,7 +121,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-12T05:53:06.884Z",
+      "at": "2026-12-13T04:27:18.600Z",
       "url": "https://api.algometrics.org/v1/metrics/microstructure",
       "host": "api.algometrics.org",
       "method": "GET",
@@ -157,7 +139,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-12T05:53:22.435Z",
+      "at": "2026-12-13T04:27:23.367Z",
       "url": "https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
       "host": "pdc-pilot-endpoint.synergyblockchaintf.workers.dev",
       "method": "GET",
@@ -175,23 +157,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-12T05:53:23.266Z",
-      "url": "https://aupm.fyi/v1/attest/lockfile",
-      "host": "aupm.fyi",
-      "method": "POST",
-      "input": "body {\"lockfileVersion\":3,\"packages\":{\"node_modules/ms\":{\"version\":\"2.1.3\"}}}",
-      "payTo": "ILGQLGQEFAKO5UPJEFTZXPKV7NLI6OJHG5NOLYPAOQHGUEG3EUMO6P6WKU",
-      "priceUsdc": "0.030000",
-      "declared": {
-        "description": "Signed in-toto attestation for every package in a package-lock.json: human review tier, reviewer, tarball integrity match, and the Algorand txid anchoring each review. $0.001 per reviewed package; fr…"
-      },
-      "verdict": "REFUSE",
-      "reason": "not_x402",
-      "detail": "expected 402, got 200",
-      "paid": false
-    },
-    {
-      "at": "2026-12-12T05:53:26.538Z",
+      "at": "2026-12-13T04:27:25.543Z",
       "url": "https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20",
       "host": "api.synergybcpacific.com",
       "method": "GET",
@@ -207,33 +173,14 @@
       "reason": "payment_failed",
       "detail": "status 402, no settlement receipt",
       "paid": false
-    },
-    {
-      "at": "2026-12-12T05:53:26.659Z",
-      "url": "https://nexus-x402-shop.vercel.app/v1/invoice-check?d=eyJyb2xlIjoiYnV5ZXIiLCJkb2N1bWVudCI6eyJudW1iZXIiOiJJTlYtMSIsImxpbmVzIjpbeyJpdGVtX2NvZGUiOiJBMSIsInF0eSI6IjIiLCJ1b20iOiJFQSIsInVuaXRfcHJpY2UiOiI1LjAwIiwibGluZV90b3RhbCI6IjEwLjAwIn1dfSwiYWdyZWVkX3ByaWNlcyI6W3siaXRlbV9jb2RlIjoiQTEiLCJ1b20iOiJFQSIsInByaWNlIjoiNC41MCJ9XX0",
-      "host": "nexus-x402-shop.vercel.app",
-      "method": "GET",
-      "input": "?d=eyJyb2xlIjoiYnV5ZXIiLCJkb2N1bWVudCI6eyJudW1iZXIiOiJJTlYtMSIsImxpbmVzIjpbeyJpdGVtX2NvZGUiOiJBMSIsInF0eSI6IjIiLCJ1b20iOiJFQSIsInVuaXRfcHJp…",
-      "payTo": "T6IVURRNR2CDTPVHZLLBLFPEEYW73RQGOPQTIQRBT5ABFZPF7CQIUUYFBQ",
-      "priceUsdc": "0.100000",
-      "declared": {
-        "description": "Check a supplier invoice (role buyer) or a customer purchase order (role seller) against agreed prices. Returns the exact dollars above or below the agreement, the same line billed twice, credit line…"
-      },
-      "verdict": "REFUSE",
-      "reason": "not_x402",
-      "detail": "expected 402, got 404",
-      "paid": false
     }
   ],
   "attempts": [
-    "POST https://algorand-indexer.xyz/api/v1/queries/results/e8q7vn1t-ZGA2ckILWj3EQx_ylOfcUgJ/unlock",
     "POST https://agent402.tools/api/hash",
     "GET https://canix402-api.compx.io/positions/claimable?address=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAY5HFKQ",
     "GET https://amarok-api.compx.io/v1/alpha/portfolio/65GJKPMEYLR2C2GHFIAUKF2CFDE6IXDB3LUTOVJ424LBMMEWJ6UXCHCBZQ?address=65GJKPMEYLR2C2GHFIAUKF2CFDE6IXDB3LUTOVJ424LBMMEWJ6UXCHCBZQ",
     "GET https://api.algometrics.org/v1/metrics/microstructure",
     "GET https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
-    "POST https://aupm.fyi/v1/attest/lockfile",
-    "GET https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20",
-    "GET https://nexus-x402-shop.vercel.app/v1/invoice-check?d=eyJyb2xlIjoiYnV5ZXIiLCJkb2N1bWVudCI6eyJudW1iZXIiOiJJTlYtMSIsImxpbmVzIjpbeyJpdGVtX2NvZGUiOiJBMSIsInF0eSI6IjIiLCJ1b20iOiJFQSIsInVuaXRfcHJpY2UiOiI1LjAwIiwibGluZV90b3RhbCI6IjEwLjAwIn1dfSwiYWdyZWVkX3ByaWNlcyI6W3siaXRlbV9jb2RlIjoiQTEiLCJ1b20iOiJFQSIsInByaWNlIjoiNC41MCJ9XX0"
+    "GET https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20"
   ]
 }
