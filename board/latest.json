@@ -3,9 +3,9 @@
   "mode": "daily",
   "network": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73ktiC1qzkkit8=",
   "networkName": "mainnet",
-  "date": "2026-12-13",
-  "startedAt": "2026-12-13T04:27:02.531Z",
-  "finishedAt": "2026-12-13T04:27:40.830Z",
+  "date": "2026-12-14",
+  "startedAt": "2026-12-14T03:46:42.937Z",
+  "finishedAt": "2026-12-14T03:47:20.987Z",
   "payer": "HVRJUKO2QDZW6UKADE7LYWQFMTT75537OPMYEWOTYIUFO4BB25TFL5IQMQ",
   "caps": {
     "perCallUsdc": "0.100000",
@@ -13,31 +13,31 @@
   },
   "selection": {
     "source": "https://facilitator.goplausible.xyz/discovery/resources (2856 items)",
-    "candidates": 7,
+    "candidates": 8,
     "excluded": {
       "other_network_or_asset": 308,
       "price_over_cap": 295,
-      "stale": 2109,
+      "stale": 2108,
       "own_address": 1,
       "bad_url": 1,
       "not_cheapest_on_host": 135
     }
   },
   "totals": {
-    "rows": 7,
+    "rows": 8,
     "allow": 0,
-    "refuse": 6,
+    "refuse": 7,
     "skipped": 0,
     "unclear": 1,
     "paidUsdc": "0.000000"
   },
-  "completedAt": "2026-12-13T04:27:25.544Z",
+  "completedAt": "2026-12-14T03:47:05.794Z",
   "reconcile": {
-    "checkedAt": "2026-12-13T04:27:40.830Z",
+    "checkedAt": "2026-12-14T03:47:20.987Z",
     "status": "ok",
     "window": {
-      "from": "2026-12-13T04:25:02.531Z",
-      "to": "2026-12-13T04:27:40.594Z"
+      "from": "2026-12-14T03:44:42.937Z",
+      "to": "2026-12-14T03:47:20.840Z"
     },
     "transfers": 0,
     "onRows": 0,
@@ -46,11 +46,11 @@
   },
   "rows": [
     {
-      "at": "2026-12-13T04:27:15.167Z",
+      "at": "2026-12-14T03:46:53.885Z",
       "url": "https://nexus.websystems.co/v1/verify-receipts",
       "host": "nexus.websystems.co",
       "method": "POST",
-      "input": "body {\"receipts\":[{\"attestation_hash\":\"1e4b9bff9221009694bda464d77e653f8c2314812a132741f6b584850698fa53\",\"manifest_hash\":\"589955a78df2359dc87370…",
+      "input": "body {\"receipts\":[{\"attestation_hash\":\"346d0c589016d787ea58cf4a186d58d935ca819c66079f1eb0439642dd9c846f\",\"manifest_hash\":\"41f034978f3b1477342b99…",
       "payTo": "T6IVURRNR2CDTPVHZLLBLFPEEYW73RQGOPQTIQRBT5ABFZPF7CQIUUYFBQ",
       "priceUsdc": "0.100000",
       "declared": {
@@ -67,7 +67,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-13T04:27:16.739Z",
+      "at": "2026-12-14T03:46:55.392Z",
       "url": "https://agent402.tools/api/hash",
       "host": "agent402.tools",
       "method": "POST",
@@ -89,7 +89,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-13T04:27:16.828Z",
+      "at": "2026-12-14T03:46:55.555Z",
       "url": "https://canix402-api.compx.io/positions/claimable?address=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAY5HFKQ",
       "host": "canix402-api.compx.io",
       "method": "GET",
@@ -105,7 +105,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-13T04:27:16.942Z",
+      "at": "2026-12-14T03:46:55.666Z",
       "url": "https://amarok-api.compx.io/v1/alpha/portfolio/65GJKPMEYLR2C2GHFIAUKF2CFDE6IXDB3LUTOVJ424LBMMEWJ6UXCHCBZQ?address=65GJKPMEYLR2C2GHFIAUKF2CFDE6IXDB3LUTOVJ424LBMMEWJ6UXCHCBZQ",
       "host": "amarok-api.compx.io",
       "method": "GET",
@@ -121,7 +121,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-13T04:27:18.600Z",
+      "at": "2026-12-14T03:46:56.723Z",
       "url": "https://api.algometrics.org/v1/metrics/microstructure",
       "host": "api.algometrics.org",
       "method": "GET",
@@ -139,7 +139,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-13T04:27:23.367Z",
+      "at": "2026-12-14T03:47:02.093Z",
       "url": "https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
       "host": "pdc-pilot-endpoint.synergyblockchaintf.workers.dev",
       "method": "GET",
@@ -157,7 +157,25 @@
       "paid": false
     },
     {
-      "at": "2026-12-13T04:27:25.543Z",
+      "at": "2026-12-14T03:47:03.132Z",
+      "url": "https://agriintellect.site/weather-risk",
+      "host": "agriintellect.site",
+      "method": "POST",
+      "input": "body {\"lat\":18.35,\"lon\":77.31,\"crop\":\"soybean\"}",
+      "payTo": "BRSMWTNWFRW26LU7FQ7CG2KY65P5HTCBXX6QAOIEM35NESQFGWM4KWEYDU",
+      "priceUsdc": "0.050000",
+      "declared": {
+        "description": "Advanced agrometeorological intelligence API. Delivers multi-horizon agronomic data: (1) 16-day forecast with derived biological & operational risk signals (GDD, spray windows); (2) ECMWF sub-seasona…",
+        "mimeType": "application/json",
+        "expectedKeys": []
+      },
+      "verdict": "REFUSE",
+      "reason": "payment_failed",
+      "detail": "status 402, no settlement receipt",
+      "paid": false
+    },
+    {
+      "at": "2026-12-14T03:47:05.793Z",
       "url": "https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20",
       "host": "api.synergybcpacific.com",
       "method": "GET",
@@ -181,6 +199,7 @@
     "GET https://amarok-api.compx.io/v1/alpha/portfolio/65GJKPMEYLR2C2GHFIAUKF2CFDE6IXDB3LUTOVJ424LBMMEWJ6UXCHCBZQ?address=65GJKPMEYLR2C2GHFIAUKF2CFDE6IXDB3LUTOVJ424LBMMEWJ6UXCHCBZQ",
     "GET https://api.algometrics.org/v1/metrics/microstructure",
     "GET https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
+    "POST https://agriintellect.site/weather-risk",
     "GET https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20"
   ]
 }
