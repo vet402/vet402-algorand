@@ -3,51 +3,50 @@
   "mode": "daily",
   "network": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73ktiC1qzkkit8=",
   "networkName": "mainnet",
-  "date": "2026-12-18",
-  "startedAt": "2026-12-18T12:40:58.022Z",
-  "finishedAt": "2026-12-18T12:41:37.144Z",
+  "date": "2026-12-19",
+  "startedAt": "2026-12-19T17:05:47.346Z",
+  "finishedAt": "2026-12-19T17:06:27.402Z",
   "payer": "HVRJUKO2QDZW6UKADE7LYWQFMTT75537OPMYEWOTYIUFO4BB25TFL5IQMQ",
   "caps": {
     "perCallUsdc": "0.100000",
     "perDayUsdc": "3.000000"
   },
   "selection": {
-    "source": "https://facilitator.goplausible.xyz/discovery/resources (2869 items)",
+    "source": "https://facilitator.goplausible.xyz/discovery/resources (2876 items)",
     "candidates": 7,
     "excluded": {
       "price_over_cap": 295,
-      "other_network_or_asset": 311,
+      "other_network_or_asset": 317,
       "stale": 2113,
       "own_address": 1,
       "bad_url": 1,
-      "not_cheapest_on_host": 141
+      "not_cheapest_on_host": 142
     }
   },
   "totals": {
     "rows": 7,
     "allow": 0,
-    "refuse": 5,
+    "refuse": 6,
     "skipped": 0,
-    "unclear": 2,
+    "unclear": 1,
     "paidUsdc": "0.000000"
   },
-  "completedAt": "2026-12-18T12:41:21.935Z",
+  "completedAt": "2026-12-19T17:06:12.172Z",
   "reconcile": {
-    "checkedAt": "2026-12-19T11:59:57.102Z",
+    "checkedAt": "2026-12-19T17:06:27.402Z",
     "status": "ok",
     "window": {
-      "from": "2026-12-18T12:38:58.022Z",
-      "to": "2026-12-18T14:41:37.144Z"
+      "from": "2026-12-19T17:03:47.346Z",
+      "to": "2026-12-19T17:06:27.235Z"
     },
     "transfers": 0,
     "onRows": 0,
     "recorded": [],
-    "unmatched": [],
-    "nextDayCheckedAt": "2026-12-19T11:59:57.102Z"
+    "unmatched": []
   },
   "rows": [
     {
-      "at": "2026-12-18T12:41:10.579Z",
+      "at": "2026-12-19T17:05:57.265Z",
       "url": "https://portmula.app/api/skills/asset-info?assetId=%3CassetId%3E",
       "host": "portmula.app",
       "method": "GET",
@@ -66,28 +65,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-18T12:41:10.580Z",
-      "url": "https://nexus.websystems.co/v1/verify-receipts",
-      "host": "nexus.websystems.co",
-      "method": "POST",
-      "input": "body {\"receipts\":[{\"attestation_hash\":\"3d15b4a8e9827cadba4f74c769b3b2be84d3f30c057c4f2edf6862ff86984fe6\",\"manifest_hash\":\"a4c9836cc0111172ddc6e6…",
-      "payTo": "T6IVURRNR2CDTPVHZLLBLFPEEYW73RQGOPQTIQRBT5ABFZPF7CQIUUYFBQ",
-      "priceUsdc": "0.100000",
-      "declared": {
-        "description": "Verify signed command-attestation receipts. POST JSON {receipts: one receipt, an array, or a bundle; expected_public_key: your pinned key (strongly advised); stale_threshold_hours: default 24}. Up to…"
-      },
-      "verdict": "REFUSE",
-      "reason": "placeholder_unfillable",
-      "detail": "the seller's example input has a placeholder vet402 does not make up (receipts[0].signed_with, receipts[0].signature, expected_public_key): not sent, not paid",
-      "unfillable": [
-        "receipts[0].signed_with",
-        "receipts[0].signature",
-        "expected_public_key"
-      ],
-      "paid": false
-    },
-    {
-      "at": "2026-12-18T12:41:12.166Z",
+      "at": "2026-12-19T17:05:58.955Z",
       "url": "https://agent402.tools/api/hash",
       "host": "agent402.tools",
       "method": "POST",
@@ -109,7 +87,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-18T12:41:12.845Z",
+      "at": "2026-12-19T17:06:02.205Z",
       "url": "https://api.algometrics.org/v1/metrics/microstructure",
       "host": "api.algometrics.org",
       "method": "GET",
@@ -127,7 +105,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-18T12:41:19.343Z",
+      "at": "2026-12-19T17:06:07.977Z",
       "url": "https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
       "host": "pdc-pilot-endpoint.synergyblockchaintf.workers.dev",
       "method": "GET",
@@ -145,7 +123,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-18T12:41:20.095Z",
+      "at": "2026-12-19T17:06:09.734Z",
       "url": "https://agriintellect.site/weather-risk",
       "host": "agriintellect.site",
       "method": "POST",
@@ -163,7 +141,23 @@
       "paid": false
     },
     {
-      "at": "2026-12-18T12:41:21.935Z",
+      "at": "2026-12-19T17:06:09.906Z",
+      "url": "https://ab.goplausible.xyz/api/coins",
+      "host": "ab.goplausible.xyz",
+      "method": "POST",
+      "input": "(none)",
+      "payTo": "UTI7PAASILRDA3ISHY5M7J7LNRX2AIVQJWI7ZKCCGKVLMFD3VPR5PWSZ4I",
+      "priceUsdc": "0.100000",
+      "declared": {
+        "description": "A 0.1 USDC coin for Arcade Bazaar: 10 plays, on any cabinet."
+      },
+      "verdict": "REFUSE",
+      "reason": "not_x402",
+      "detail": "expected 402, got 401",
+      "paid": false
+    },
+    {
+      "at": "2026-12-19T17:06:12.171Z",
       "url": "https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20",
       "host": "api.synergybcpacific.com",
       "method": "GET",
@@ -186,6 +180,7 @@
     "GET https://api.algometrics.org/v1/metrics/microstructure",
     "GET https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
     "POST https://agriintellect.site/weather-risk",
+    "POST https://ab.goplausible.xyz/api/coins",
     "GET https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20"
   ]
 }
