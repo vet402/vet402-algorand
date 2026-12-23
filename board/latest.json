@@ -3,41 +3,41 @@
   "mode": "daily",
   "network": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73ktiC1qzkkit8=",
   "networkName": "mainnet",
-  "date": "2026-12-22",
-  "startedAt": "2026-12-22T00:28:18.161Z",
-  "finishedAt": "2026-12-22T00:28:58.896Z",
+  "date": "2026-12-23",
+  "startedAt": "2026-12-23T13:44:36.822Z",
+  "finishedAt": "2026-12-23T13:45:18.739Z",
   "payer": "HVRJUKO2QDZW6UKADE7LYWQFMTT75537OPMYEWOTYIUFO4BB25TFL5IQMQ",
   "caps": {
     "perCallUsdc": "0.100000",
     "perDayUsdc": "3.000000"
   },
   "selection": {
-    "source": "https://facilitator.goplausible.xyz/discovery/resources (2882 items)",
-    "candidates": 9,
+    "source": "https://facilitator.goplausible.xyz/discovery/resources (2885 items)",
+    "candidates": 8,
     "excluded": {
+      "other_network_or_asset": 319,
       "price_over_cap": 295,
-      "other_network_or_asset": 318,
-      "stale": 2081,
+      "stale": 2104,
       "own_address": 1,
       "bad_url": 1,
-      "not_cheapest_on_host": 177
+      "not_cheapest_on_host": 157
     }
   },
   "totals": {
-    "rows": 9,
+    "rows": 8,
     "allow": 0,
-    "refuse": 8,
+    "refuse": 7,
     "skipped": 0,
     "unclear": 1,
     "paidUsdc": "0.000000"
   },
-  "completedAt": "2026-12-22T00:28:43.745Z",
+  "completedAt": "2026-12-23T13:45:03.575Z",
   "reconcile": {
-    "checkedAt": "2026-12-22T00:28:58.896Z",
+    "checkedAt": "2026-12-23T13:45:18.739Z",
     "status": "ok",
     "window": {
-      "from": "2026-12-22T00:26:18.161Z",
-      "to": "2026-12-22T00:28:58.801Z"
+      "from": "2026-12-23T13:42:36.822Z",
+      "to": "2026-12-23T13:45:18.625Z"
     },
     "transfers": 0,
     "onRows": 0,
@@ -46,7 +46,7 @@
   },
   "rows": [
     {
-      "at": "2026-12-22T00:28:25.388Z",
+      "at": "2026-12-23T13:44:43.484Z",
       "url": "https://portmula.app/api/skills/build-loan-close?agent=%3Cagent%3E",
       "host": "portmula.app",
       "method": "GET",
@@ -65,7 +65,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-22T00:28:26.323Z",
+      "at": "2026-12-23T13:44:44.217Z",
       "url": "https://agent402.tools/api/hash",
       "host": "agent402.tools",
       "method": "POST",
@@ -87,25 +87,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-22T00:28:27.892Z",
-      "url": "https://api.algometrics.org/v1/metrics/microstructure",
-      "host": "api.algometrics.org",
-      "method": "GET",
-      "input": "(none)",
-      "payTo": "UWC5Y6N5YWP3MKE2ABBZ42HQGJGRBOOVBUL4WCJFCKSBT5FY4CREDTDKZY",
-      "priceUsdc": "0.010000",
-      "declared": {
-        "description": "ALGO-USD market microstructure metrics from Coinbase trade data: VPIN (adverse selection risk) and order-flow imbalance",
-        "mimeType": "application/json",
-        "expectedKeys": []
-      },
-      "verdict": "REFUSE",
-      "reason": "payment_failed",
-      "detail": "status 402, no settlement receipt",
-      "paid": false
-    },
-    {
-      "at": "2026-12-22T00:28:29.096Z",
+      "at": "2026-12-23T13:44:45.486Z",
       "url": "https://kerbiq.de/api/v1/x402-stamp.php",
       "host": "kerbiq.de",
       "method": "POST",
@@ -121,7 +103,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-22T00:28:33.497Z",
+      "at": "2026-12-23T13:44:57.467Z",
       "url": "https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
       "host": "pdc-pilot-endpoint.synergyblockchaintf.workers.dev",
       "method": "GET",
@@ -139,7 +121,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-22T00:28:35.886Z",
+      "at": "2026-12-23T13:44:59.939Z",
       "url": "https://x402-echo-service.vercel.app/api/echo/test",
       "host": "x402-echo-service.vercel.app",
       "method": "GET",
@@ -157,7 +139,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-22T00:28:37.543Z",
+      "at": "2026-12-23T13:45:01.653Z",
       "url": "https://oyapicks.app/api/x402/search-algo?q=world+cup",
       "host": "oyapicks.app",
       "method": "GET",
@@ -175,7 +157,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-22T00:28:37.614Z",
+      "at": "2026-12-23T13:45:01.939Z",
       "url": "https://ab.goplausible.xyz/api/coins",
       "host": "ab.goplausible.xyz",
       "method": "POST",
@@ -191,7 +173,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-22T00:28:43.744Z",
+      "at": "2026-12-23T13:45:03.574Z",
       "url": "https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20",
       "host": "api.synergybcpacific.com",
       "method": "GET",
@@ -211,7 +193,6 @@
   ],
   "attempts": [
     "POST https://agent402.tools/api/hash",
-    "GET https://api.algometrics.org/v1/metrics/microstructure",
     "POST https://kerbiq.de/api/v1/x402-stamp.php",
     "GET https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
     "GET https://x402-echo-service.vercel.app/api/echo/test",

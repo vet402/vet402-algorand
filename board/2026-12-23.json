@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "mode": "daily",
+  "network": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73ktiC1qzkkit8=",
+  "networkName": "mainnet",
+  "date": "2026-12-23",
+  "startedAt": "2026-12-23T13:44:36.822Z",
+  "finishedAt": "2026-12-23T13:45:18.739Z",
+  "payer": "HVRJUKO2QDZW6UKADE7LYWQFMTT75537OPMYEWOTYIUFO4BB25TFL5IQMQ",
+  "caps": {
+    "perCallUsdc": "0.100000",
+    "perDayUsdc": "3.000000"
+  },
+  "selection": {
+    "source": "https://facilitator.goplausible.xyz/discovery/resources (2885 items)",
+    "candidates": 8,
+    "excluded": {
+      "other_network_or_asset": 319,
+      "price_over_cap": 295,
+      "stale": 2104,
+      "own_address": 1,
+      "bad_url": 1,
+      "not_cheapest_on_host": 157
+    }
+  },
+  "totals": {
+    "rows": 8,
+    "allow": 0,
+    "refuse": 7,
+    "skipped": 0,
+    "unclear": 1,
+    "paidUsdc": "0.000000"
+  },
+  "completedAt": "2026-12-23T13:45:03.575Z",
+  "reconcile": {
+    "checkedAt": "2026-12-23T13:45:18.739Z",
+    "status": "ok",
+    "window": {
+      "from": "2026-12-23T13:42:36.822Z",
+      "to": "2026-12-23T13:45:18.625Z"
+    },
+    "transfers": 0,
+    "onRows": 0,
+    "recorded": [],
+    "unmatched": []
+  },
+  "rows": [
+    {
+      "at": "2026-12-23T13:44:43.484Z",
+      "url": "https://portmula.app/api/skills/build-loan-close?agent=%3Cagent%3E",
+      "host": "portmula.app",
+      "method": "GET",
+      "input": "?agent=%3Cagent%3E",
+      "payTo": "3WDEMBYC7VG3ABWKF7XWPLZZV4U5OZFSXYY2XFVFBCXURNAZJWBZ3LSVH4",
+      "priceUsdc": "0.000000",
+      "declared": {
+        "description": "PortMula: build an UNSIGNED group that repays everything owed, withdraws all the collateral and closes the wallet's loan on Folks Finance"
+      },
+      "verdict": "REFUSE",
+      "reason": "placeholder_unfillable",
+      "detail": "the seller's example input has a placeholder vet402 does not make up (?agent): not sent, not paid",
+      "unfillable": [
+        "?agent"
+      ],
+      "paid": false
+    },
+    {
+      "at": "2026-12-23T13:44:44.217Z",
+      "url": "https://agent402.tools/api/hash",
+      "host": "agent402.tools",
+      "method": "POST",
+      "input": "body {\"text\":\"hello world\",\"algo\":\"sha256\"}",
+      "payTo": "C7IIHG7SPLPZ5H7ZT6HW3UV2OQMQQE6Y2HBNGZXSLRJULE42BEE2OY2XIE",
+      "priceUsdc": "0.001000",
+      "declared": {
+        "description": "Cryptographic hash of a text string - sha256 (default), sha512, sha1 or md5 - returned as hex and base64. Use it for content fingerprints, integrity checks and deterministic ids; pure computation, in…",
+        "mimeType": "application/json",
+        "expectedKeys": [
+          "algo",
+          "hex",
+          "base64"
+        ]
+      },
+      "verdict": "REFUSE",
+      "reason": "payment_failed",
+      "detail": "status 402, no settlement receipt",
+      "paid": false
+    },
+    {
+      "at": "2026-12-23T13:44:45.486Z",
+      "url": "https://kerbiq.de/api/v1/x402-stamp.php",
+      "host": "kerbiq.de",
+      "method": "POST",
+      "input": "body {\"hash\":\"35288437c8c07739b4a01a068063211db890e34a14e5a529b773dd6a52d91631\"}",
+      "payTo": "D7NSNLMDLEVNKNWL64XG27UXIF5MY5ZDNI54S7EZPHM2JNCOBWVNBDPHUM",
+      "priceUsdc": "0.010000",
+      "declared": {
+        "description": "Timestamp a SHA-256 hash on Algorand mainnet (post-quantum state proofs). Returns a .kerbiq.json proof."
+      },
+      "verdict": "REFUSE",
+      "reason": "not_x402",
+      "detail": "expected 402, got 200",
+      "paid": false
+    },
+    {
+      "at": "2026-12-23T13:44:57.467Z",
+      "url": "https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
+      "host": "pdc-pilot-endpoint.synergyblockchaintf.workers.dev",
+      "method": "GET",
+      "input": "(none)",
+      "payTo": "LN745UCDQNFIBDY6JFW7FNK333MADQZQVQFMCVR3GXXUTB52O2NYPZN3YY",
+      "priceUsdc": "0.010000",
+      "declared": {
+        "description": "Key findings summary for Pacific Tuna Stock Assessment — PDC Demo (Synthetic). Returns stock status by species, coverage statistics, and 3 key findings. SYNTHETIC DEMO DATA.",
+        "mimeType": "",
+        "expectedKeys": []
+      },
+      "verdict": "REFUSE",
+      "reason": "payment_failed",
+      "detail": "status 402, no settlement receipt",
+      "paid": false
+    },
+    {
+      "at": "2026-12-23T13:44:59.939Z",
+      "url": "https://x402-echo-service.vercel.app/api/echo/test",
+      "host": "x402-echo-service.vercel.app",
+      "method": "GET",
+      "input": "(none)",
+      "payTo": "X4O22L6VU7UUUB5QNHHNMGZIQMG44MF4TVMMKOLXJLAUXHUQT3JLG5CZCI",
+      "priceUsdc": "0.010000",
+      "declared": {
+        "description": "Instant 0.01 USDC x402 payment verification & auto-refund ping endpoint on Algorand",
+        "mimeType": "application/json",
+        "expectedKeys": []
+      },
+      "verdict": "REFUSE",
+      "reason": "payment_failed",
+      "detail": "status 402, no settlement receipt",
+      "paid": false
+    },
+    {
+      "at": "2026-12-23T13:45:01.653Z",
+      "url": "https://oyapicks.app/api/x402/search-algo?q=world+cup",
+      "host": "oyapicks.app",
+      "method": "GET",
+      "input": "?q=world+cup",
+      "payTo": "NMVLONWVRZUTUSHOVJLPQZTKII4RNCHA33R5HRRWHBCHGMU4BLIKIJAVA4",
+      "priceUsdc": "0.020000",
+      "declared": {
+        "description": "Keyword search of live Polymarket and Alpha Arcade prediction markets. Pass ?q= to get matching questions with venue, implied probability, 24h USD volume, and end date.",
+        "mimeType": "application/json",
+        "expectedKeys": []
+      },
+      "verdict": "REFUSE",
+      "reason": "payment_failed",
+      "detail": "status 402, no settlement receipt",
+      "paid": false
+    },
+    {
+      "at": "2026-12-23T13:45:01.939Z",
+      "url": "https://ab.goplausible.xyz/api/coins",
+      "host": "ab.goplausible.xyz",
+      "method": "POST",
+      "input": "(none)",
+      "payTo": "UTI7PAASILRDA3ISHY5M7J7LNRX2AIVQJWI7ZKCCGKVLMFD3VPR5PWSZ4I",
+      "priceUsdc": "0.100000",
+      "declared": {
+        "description": "A 0.1 USDC coin for Arcade Bazaar: 10 plays, on any cabinet."
+      },
+      "verdict": "REFUSE",
+      "reason": "not_x402",
+      "detail": "expected 402, got 401",
+      "paid": false
+    },
+    {
+      "at": "2026-12-23T13:45:03.574Z",
+      "url": "https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20",
+      "host": "api.synergybcpacific.com",
+      "method": "GET",
+      "input": "?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20",
+      "payTo": "LN745UCDQNFIBDY6JFW7FNK333MADQZQVQFMCVR3GXXUTB52O2NYPZN3YY",
+      "priceUsdc": "0.001000",
+      "declared": {
+        "description": "Search Pacific data endpoints by category, country, price, keywords",
+        "mimeType": "application/json",
+        "expectedKeys": []
+      },
+      "verdict": "REFUSE",
+      "reason": "payment_failed",
+      "detail": "status 402, no settlement receipt",
+      "paid": false
+    }
+  ],
+  "attempts": [
+    "POST https://agent402.tools/api/hash",
+    "POST https://kerbiq.de/api/v1/x402-stamp.php",
+    "GET https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
+    "GET https://x402-echo-service.vercel.app/api/echo/test",
+    "GET https://oyapicks.app/api/x402/search-algo?q=world+cup",
+    "POST https://ab.goplausible.xyz/api/coins",
+    "GET https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20"
+  ]
+}
