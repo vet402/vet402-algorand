@@ -3,41 +3,41 @@
   "mode": "daily",
   "network": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73ktiC1qzkkit8=",
   "networkName": "mainnet",
-  "date": "2026-12-27",
-  "startedAt": "2026-12-27T13:11:52.234Z",
-  "finishedAt": "2026-12-27T13:12:30.024Z",
+  "date": "2026-12-28",
+  "startedAt": "2026-12-28T16:33:04.648Z",
+  "finishedAt": "2026-12-28T16:33:41.673Z",
   "payer": "HVRJUKO2QDZW6UKADE7LYWQFMTT75537OPMYEWOTYIUFO4BB25TFL5IQMQ",
   "caps": {
     "perCallUsdc": "0.100000",
     "perDayUsdc": "3.000000"
   },
   "selection": {
-    "source": "https://facilitator.goplausible.xyz/discovery/resources (2890 items)",
-    "candidates": 6,
+    "source": "https://facilitator.goplausible.xyz/discovery/resources (2891 items)",
+    "candidates": 5,
     "excluded": {
+      "other_network_or_asset": 324,
       "price_over_cap": 295,
-      "other_network_or_asset": 323,
-      "stale": 2103,
+      "stale": 2105,
       "own_address": 1,
       "bad_url": 1,
-      "not_cheapest_on_host": 161
+      "not_cheapest_on_host": 160
     }
   },
   "totals": {
-    "rows": 6,
+    "rows": 5,
     "allow": 0,
-    "refuse": 5,
+    "refuse": 4,
     "skipped": 0,
     "unclear": 1,
     "paidUsdc": "0.000000"
   },
-  "completedAt": "2026-12-27T13:12:14.764Z",
+  "completedAt": "2026-12-28T16:33:26.440Z",
   "reconcile": {
-    "checkedAt": "2026-12-27T13:12:30.024Z",
+    "checkedAt": "2026-12-28T16:33:41.673Z",
     "status": "ok",
     "window": {
-      "from": "2026-12-27T13:09:52.234Z",
-      "to": "2026-12-27T13:12:29.838Z"
+      "from": "2026-12-28T16:31:04.648Z",
+      "to": "2026-12-28T16:33:41.490Z"
     },
     "transfers": 0,
     "onRows": 0,
@@ -46,26 +46,29 @@
   },
   "rows": [
     {
-      "at": "2026-12-27T13:12:03.473Z",
-      "url": "https://portmula.app/api/skills/build-loan-close?agent=%3Cagent%3E",
+      "at": "2026-12-28T16:33:16.728Z",
+      "url": "https://portmula.app/api/skills/build-send?agent=%3Cagent%3E&recipient=%3Crecipient%3E&assetId=%3CassetId%3E&amount=%3Camount%3E",
       "host": "portmula.app",
       "method": "GET",
-      "input": "?agent=%3Cagent%3E",
+      "input": "?agent=%3Cagent%3E&recipient=%3Crecipient%3E&assetId=%3CassetId%3E&amount=%3Camount%3E",
       "payTo": "3WDEMBYC7VG3ABWKF7XWPLZZV4U5OZFSXYY2XFVFBCXURNAZJWBZ3LSVH4",
       "priceUsdc": "0.000000",
       "declared": {
-        "description": "PortMula: build an UNSIGNED group that repays everything owed, withdraws all the collateral and closes the wallet's loan on Folks Finance"
+        "description": "PortMula: build an UNSIGNED transaction sending an asset to an address"
       },
       "verdict": "REFUSE",
       "reason": "placeholder_unfillable",
-      "detail": "the seller's example input has a placeholder vet402 does not make up (?agent): not sent, not paid",
+      "detail": "the seller's example input has a placeholder vet402 does not make up (?agent, ?recipient, ?assetId, ?amount): not sent, not paid",
       "unfillable": [
-        "?agent"
+        "?agent",
+        "?recipient",
+        "?assetId",
+        "?amount"
       ],
       "paid": false
     },
     {
-      "at": "2026-12-27T13:12:05.180Z",
+      "at": "2026-12-28T16:33:17.584Z",
       "url": "https://agent402.tools/api/hash",
       "host": "agent402.tools",
       "method": "POST",
@@ -87,7 +90,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-27T13:12:06.467Z",
+      "at": "2026-12-28T16:33:18.501Z",
       "url": "https://oyapicks.app/api/x402/single-market-algo",
       "host": "oyapicks.app",
       "method": "GET",
@@ -105,7 +108,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-27T13:12:10.738Z",
+      "at": "2026-12-28T16:33:23.696Z",
       "url": "https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
       "host": "pdc-pilot-endpoint.synergyblockchaintf.workers.dev",
       "method": "GET",
@@ -123,25 +126,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-27T13:12:12.433Z",
-      "url": "https://x402-echo-service.vercel.app/api/echo/test",
-      "host": "x402-echo-service.vercel.app",
-      "method": "GET",
-      "input": "(none)",
-      "payTo": "X4O22L6VU7UUUB5QNHHNMGZIQMG44MF4TVMMKOLXJLAUXHUQT3JLG5CZCI",
-      "priceUsdc": "0.010000",
-      "declared": {
-        "description": "Instant 0.01 USDC x402 payment verification & auto-refund ping endpoint on Algorand",
-        "mimeType": "application/json",
-        "expectedKeys": []
-      },
-      "verdict": "REFUSE",
-      "reason": "payment_failed",
-      "detail": "status 402, no settlement receipt",
-      "paid": false
-    },
-    {
-      "at": "2026-12-27T13:12:14.763Z",
+      "at": "2026-12-28T16:33:26.440Z",
       "url": "https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20",
       "host": "api.synergybcpacific.com",
       "method": "GET",
@@ -163,7 +148,6 @@
     "POST https://agent402.tools/api/hash",
     "GET https://oyapicks.app/api/x402/single-market-algo",
     "GET https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
-    "GET https://x402-echo-service.vercel.app/api/echo/test",
     "GET https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20"
   ]
 }
