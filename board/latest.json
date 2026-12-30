@@ -3,24 +3,24 @@
   "mode": "daily",
   "network": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73ktiC1qzkkit8=",
   "networkName": "mainnet",
-  "date": "2026-12-29",
-  "startedAt": "2026-12-29T01:48:56.601Z",
-  "finishedAt": "2026-12-29T01:49:36.245Z",
+  "date": "2026-12-30",
+  "startedAt": "2026-12-30T14:15:37.517Z",
+  "finishedAt": "2026-12-30T14:16:17.402Z",
   "payer": "HVRJUKO2QDZW6UKADE7LYWQFMTT75537OPMYEWOTYIUFO4BB25TFL5IQMQ",
   "caps": {
     "perCallUsdc": "0.100000",
     "perDayUsdc": "3.000000"
   },
   "selection": {
-    "source": "https://facilitator.goplausible.xyz/discovery/resources (2895 items)",
+    "source": "https://facilitator.goplausible.xyz/discovery/resources (2898 items)",
     "candidates": 5,
     "excluded": {
-      "other_network_or_asset": 324,
       "price_over_cap": 293,
-      "stale": 2061,
+      "other_network_or_asset": 327,
+      "stale": 2108,
       "own_address": 1,
       "bad_url": 1,
-      "not_cheapest_on_host": 210
+      "not_cheapest_on_host": 163
     }
   },
   "totals": {
@@ -31,13 +31,13 @@
     "unclear": 1,
     "paidUsdc": "0.000000"
   },
-  "completedAt": "2026-12-29T01:49:21.074Z",
+  "completedAt": "2026-12-30T14:16:02.189Z",
   "reconcile": {
-    "checkedAt": "2026-12-29T01:49:36.245Z",
+    "checkedAt": "2026-12-30T14:16:17.402Z",
     "status": "ok",
     "window": {
-      "from": "2026-12-29T01:46:56.601Z",
-      "to": "2026-12-29T01:49:36.132Z"
+      "from": "2026-12-30T14:13:37.517Z",
+      "to": "2026-12-30T14:16:17.228Z"
     },
     "transfers": 0,
     "onRows": 0,
@@ -46,7 +46,7 @@
   },
   "rows": [
     {
-      "at": "2026-12-29T01:49:06.744Z",
+      "at": "2026-12-30T14:15:48.766Z",
       "url": "https://portmula.app/api/skills/build-send?agent=%3Cagent%3E&recipient=%3Crecipient%3E&assetId=%3CassetId%3E&amount=%3Camount%3E",
       "host": "portmula.app",
       "method": "GET",
@@ -68,7 +68,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-29T01:49:07.935Z",
+      "at": "2026-12-30T14:15:51.334Z",
       "url": "https://agent402.tools/api/hash",
       "host": "agent402.tools",
       "method": "POST",
@@ -90,7 +90,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-29T01:49:09.426Z",
+      "at": "2026-12-30T14:15:52.332Z",
       "url": "https://oyapicks.app/api/x402/single-market-algo",
       "host": "oyapicks.app",
       "method": "GET",
@@ -108,7 +108,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-29T01:49:19.423Z",
+      "at": "2026-12-30T14:16:00.219Z",
       "url": "https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
       "host": "pdc-pilot-endpoint.synergyblockchaintf.workers.dev",
       "method": "GET",
@@ -126,7 +126,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-29T01:49:21.074Z",
+      "at": "2026-12-30T14:16:02.188Z",
       "url": "https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20",
       "host": "api.synergybcpacific.com",
       "method": "GET",
