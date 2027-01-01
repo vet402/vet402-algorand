@@ -3,9 +3,9 @@
   "mode": "daily",
   "network": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73ktiC1qzkkit8=",
   "networkName": "mainnet",
-  "date": "2026-12-31",
-  "startedAt": "2026-12-31T14:28:48.624Z",
-  "finishedAt": "2026-12-31T14:29:27.215Z",
+  "date": "2027-01-01",
+  "startedAt": "2027-01-01T14:55:14.121Z",
+  "finishedAt": "2027-01-01T14:55:49.959Z",
   "payer": "HVRJUKO2QDZW6UKADE7LYWQFMTT75537OPMYEWOTYIUFO4BB25TFL5IQMQ",
   "caps": {
     "perCallUsdc": "0.100000",
@@ -13,31 +13,31 @@
   },
   "selection": {
     "source": "https://facilitator.goplausible.xyz/discovery/resources (2898 items)",
-    "candidates": 5,
+    "candidates": 4,
     "excluded": {
       "other_network_or_asset": 327,
       "price_over_cap": 293,
-      "stale": 2109,
+      "stale": 2110,
       "own_address": 1,
       "bad_url": 1,
       "not_cheapest_on_host": 162
     }
   },
   "totals": {
-    "rows": 5,
+    "rows": 4,
     "allow": 0,
     "refuse": 4,
     "skipped": 0,
-    "unclear": 1,
+    "unclear": 0,
     "paidUsdc": "0.000000"
   },
-  "completedAt": "2026-12-31T14:29:12.030Z",
+  "completedAt": "2027-01-01T14:55:34.792Z",
   "reconcile": {
-    "checkedAt": "2026-12-31T14:29:27.215Z",
+    "checkedAt": "2027-01-01T14:55:49.959Z",
     "status": "ok",
     "window": {
-      "from": "2026-12-31T14:26:48.624Z",
-      "to": "2026-12-31T14:29:27.076Z"
+      "from": "2027-01-01T14:53:14.121Z",
+      "to": "2027-01-01T14:55:49.827Z"
     },
     "transfers": 0,
     "onRows": 0,
@@ -46,29 +46,7 @@
   },
   "rows": [
     {
-      "at": "2026-12-31T14:29:00.544Z",
-      "url": "https://portmula.app/api/skills/build-send?agent=%3Cagent%3E&recipient=%3Crecipient%3E&assetId=%3CassetId%3E&amount=%3Camount%3E",
-      "host": "portmula.app",
-      "method": "GET",
-      "input": "?agent=%3Cagent%3E&recipient=%3Crecipient%3E&assetId=%3CassetId%3E&amount=%3Camount%3E",
-      "payTo": "3WDEMBYC7VG3ABWKF7XWPLZZV4U5OZFSXYY2XFVFBCXURNAZJWBZ3LSVH4",
-      "priceUsdc": "0.000000",
-      "declared": {
-        "description": "PortMula: build an UNSIGNED transaction sending an asset to an address"
-      },
-      "verdict": "REFUSE",
-      "reason": "placeholder_unfillable",
-      "detail": "the seller's example input has a placeholder vet402 does not make up (?agent, ?recipient, ?assetId, ?amount): not sent, not paid",
-      "unfillable": [
-        "?agent",
-        "?recipient",
-        "?assetId",
-        "?amount"
-      ],
-      "paid": false
-    },
-    {
-      "at": "2026-12-31T14:29:01.655Z",
+      "at": "2027-01-01T14:55:24.224Z",
       "url": "https://agent402.tools/api/hash",
       "host": "agent402.tools",
       "method": "POST",
@@ -90,7 +68,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-31T14:29:03.272Z",
+      "at": "2027-01-01T14:55:25.627Z",
       "url": "https://oyapicks.app/api/x402/single-market-algo",
       "host": "oyapicks.app",
       "method": "GET",
@@ -108,7 +86,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-31T14:29:09.123Z",
+      "at": "2027-01-01T14:55:33.465Z",
       "url": "https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
       "host": "pdc-pilot-endpoint.synergyblockchaintf.workers.dev",
       "method": "GET",
@@ -126,7 +104,7 @@
       "paid": false
     },
     {
-      "at": "2026-12-31T14:29:12.029Z",
+      "at": "2027-01-01T14:55:34.791Z",
       "url": "https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20",
       "host": "api.synergybcpacific.com",
       "method": "GET",
