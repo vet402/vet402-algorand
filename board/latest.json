@@ -3,9 +3,9 @@
   "mode": "daily",
   "network": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73ktiC1qzkkit8=",
   "networkName": "mainnet",
-  "date": "2027-01-01",
-  "startedAt": "2027-01-01T14:55:14.121Z",
-  "finishedAt": "2027-01-01T14:55:49.959Z",
+  "date": "2027-01-02",
+  "startedAt": "2027-01-02T13:39:09.355Z",
+  "finishedAt": "2027-01-02T13:39:44.772Z",
   "payer": "HVRJUKO2QDZW6UKADE7LYWQFMTT75537OPMYEWOTYIUFO4BB25TFL5IQMQ",
   "caps": {
     "perCallUsdc": "0.100000",
@@ -15,8 +15,8 @@
     "source": "https://facilitator.goplausible.xyz/discovery/resources (2898 items)",
     "candidates": 4,
     "excluded": {
-      "other_network_or_asset": 327,
       "price_over_cap": 293,
+      "other_network_or_asset": 327,
       "stale": 2110,
       "own_address": 1,
       "bad_url": 1,
@@ -31,13 +31,13 @@
     "unclear": 0,
     "paidUsdc": "0.000000"
   },
-  "completedAt": "2027-01-01T14:55:34.792Z",
+  "completedAt": "2027-01-02T13:39:29.619Z",
   "reconcile": {
-    "checkedAt": "2027-01-01T14:55:49.959Z",
+    "checkedAt": "2027-01-02T13:39:44.772Z",
     "status": "ok",
     "window": {
-      "from": "2027-01-01T14:53:14.121Z",
-      "to": "2027-01-01T14:55:49.827Z"
+      "from": "2027-01-02T13:37:09.355Z",
+      "to": "2027-01-02T13:39:44.680Z"
     },
     "transfers": 0,
     "onRows": 0,
@@ -46,7 +46,7 @@
   },
   "rows": [
     {
-      "at": "2027-01-01T14:55:24.224Z",
+      "at": "2027-01-02T13:39:19.116Z",
       "url": "https://agent402.tools/api/hash",
       "host": "agent402.tools",
       "method": "POST",
@@ -68,7 +68,7 @@
       "paid": false
     },
     {
-      "at": "2027-01-01T14:55:25.627Z",
+      "at": "2027-01-02T13:39:19.968Z",
       "url": "https://oyapicks.app/api/x402/single-market-algo",
       "host": "oyapicks.app",
       "method": "GET",
@@ -86,7 +86,7 @@
       "paid": false
     },
     {
-      "at": "2027-01-01T14:55:33.465Z",
+      "at": "2027-01-02T13:39:27.907Z",
       "url": "https://pdc-pilot-endpoint.synergyblockchaintf.workers.dev/summary",
       "host": "pdc-pilot-endpoint.synergyblockchaintf.workers.dev",
       "method": "GET",
@@ -104,7 +104,7 @@
       "paid": false
     },
     {
-      "at": "2027-01-01T14:55:34.791Z",
+      "at": "2027-01-02T13:39:29.619Z",
       "url": "https://api.synergybcpacific.com/search?category=fisheries&keywords=tuna+stock&country=WS&trust_tier=bronze&price_max=1&time_period_start=2020&page=1&limit=20",
       "host": "api.synergybcpacific.com",
       "method": "GET",
